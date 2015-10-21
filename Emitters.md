@@ -3,17 +3,19 @@ To be able to see something in our rendering we need to add at least one emitter
 
 ## Point light (type="point")
 ### Description
-
+A simple point light.
 ### Properties
-| Parameter     | Type          | Description              |
-| ------------- |:-------------:| ------------------------:|
-| sampleCount   | integer       | The number of samples.   |
+| Parameter     | Type          | Description                       |
+| ------------- |:-------------:| ---------------------------------:|
+| position      | point         | The position of the point light   |
+| power         | color         | The power of the point light      |
 
 ### Code example
 ```xml
-<sampler type="independent">
-	<integer name="sampleCount" value="64"/>
-</sampler>
+<emitter type="point">
+	<point name="position" value="-8,5,0"/>
+	<color name="power" value="500,250,250"/>
+</emitter>
 ```
 
 ## Area light (type="area")
