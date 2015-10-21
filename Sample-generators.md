@@ -19,4 +19,3 @@ This sampler is the most basic generator, it creates uniform distributed samples
 ```
 
 # ToDo
-Add maybe more samplers e.g. Stratified sampler
