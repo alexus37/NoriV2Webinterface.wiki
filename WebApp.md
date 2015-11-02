@@ -16,6 +16,9 @@ Features:
 
 # API
 
+/* clientapp (angular app)
 /users*
+
 /scenes*
+
 /render <- websocket
