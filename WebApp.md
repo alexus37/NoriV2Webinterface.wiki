@@ -23,3 +23,13 @@ Features:
 /scenes*
 
 /render <- websocket
+
+# Guidelines:
+
+## Serving Angular with Django or Nginx
+
+http://stackoverflow.com/questions/18148909/what-are-the-best-practices-to-use-angularjs-with-django
+
+## API for Angular and Django
+
+http://blog.kevinastone.com/getting-started-with-django-rest-framework-and-angularjs.html
